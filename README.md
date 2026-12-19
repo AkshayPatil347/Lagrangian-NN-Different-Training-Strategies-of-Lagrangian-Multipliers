@@ -1,1 +1,3 @@
 # Lagrangian-NN-Different-Training-Strategies-of-Lagrangian-Multipliers
+
+References -> Implementation of Best NN is Lagrangian NN with variable width for CIFAR 10 dataset and the claim still holds...
