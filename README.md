@@ -2,14 +2,19 @@
 
 Claim -> Lagragian NN performs on par if not better than Feedforward NN , and if the base architecture is changed to CNN or VIT then it will theoretically perform on par if not better as well... owing to activation function being trainable for the given dataaaset for fixed depth architectures.
 
-Following Strategies to train Lagrangian Multipliers are implemented...
+Following Strategies to train Lagrangian Multipliers are implemented...and the Results of Implementation ->
 
-LagrangianNNOVRClassifier()
-WeightedAverageLagrangianNNOVRClassifier()
-GeneralLagrangianNNOVRClassifier()
-ChebyshevConstrainedLagrangianNN()
-ChebyshevConstrainedNN()
-Multilayered Monomial and Chebyshev Basis along with other basis can also be implemented...
+LagrangianNNOVRClassifier -> Epoch: 47 / 500 Train Loss :0.00907524 Train Accuracy : 0.6909 Val Accuracy : 0.5042
+
+WeightedAverageLagrangianNNOVRClassifier() -> Epoch: 70 / 500 Train Loss :0.00099706 Train Accuracy : 0.6544 Val Accuracy : 0.5212 # Max Val Accuracy -> 0.54
+
+GeneralLagrangianNNOVRClassifier() -> Epoch: 146 / 500 Train Loss :0.01048442 Train Accuracy : 0.6354 Val Accuracy : 0.4508 # Max Val Accuracy 0.46
+
+ChebyshevConstrainedLagrangianNN() -> Epoch: 84 / 500 Train Loss :0.00120571 Train Accuracy : 0.6512 Val Accuracy : 0.4305
+
+ChebyshevConstrainedNN() (1e-5 as LR) -> Epoch: 68 / 500 Train Loss :0.00200014 Train Accuracy : 0.5045 Val Accuracy : 0.3650 , Later overfits
+
+MMSPA with Monomial and Chebyshev Basis can also be implemented
 
 Lagrangian NN -> Shared Lagrangian Vectors per class (Implemented Below) ...
 
